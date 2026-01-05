@@ -1,0 +1,79 @@
+{
+    "company": "AndesTech Solutions",
+    "country": "Colombia",
+    "industry": "Technology and Data Services",
+    "employees": [
+        {
+            "id": 1,
+            "name": "Laura Martinez",
+            "email": "laura.martinez@andestek.com",
+            "department": "Data",
+            "role": "Data Analyst",
+            "skills": [
+                "Python",
+                "SQL",
+                "Excel"
+            ],
+            "active": true
+        },
+        {
+            "id": 2,
+            "name": "Carlos Rojas",
+            "email": "carlos.rojas@andestek.com",
+            "department": "Software",
+            "role": "Junior Python Developer",
+            "skills": [
+                "Python",
+                "SQLite",
+                "Git"
+            ],
+            "active": true
+        },
+        {
+            "id": 3,
+            "name": "Ana Gómez",
+            "email": "ana.gomez@andestek.com",
+            "department": "Automation",
+            "role": "Automation Engineer",
+            "skills": [
+                "PLC",
+                "Python",
+                "Industrial Automation"
+            ],
+            "active": true
+        },
+        {
+            "id": 4,
+            "name": "Juan Perez",
+            "email": "juan.perez@andestek.com",
+            "department": "IT Support",
+            "role": "IT Technician",
+            "skills": [
+                "Networking",
+                "Hardware",
+                "Troubleshooting"
+            ],
+            "active": false
+        }
+    ],
+    "projects": [
+        {
+            "project_id": 101,
+            "name": "Sales Data Analysis",
+            "department": "Data",
+            "status": "Completed"
+        },
+        {
+            "project_id": 102,
+            "name": "Internal Automation System",
+            "department": "Automation",
+            "status": "In Progress"
+        },
+        {
+            "project_id": 103,
+            "name": "Customer Management Platform",
+            "department": "Software",
+            "status": "In Progress"
+        }
+    ]
+}
